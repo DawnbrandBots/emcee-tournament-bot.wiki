@@ -16,7 +16,7 @@ Emcee's prefix is `mc!`. For example, to use the `create` command, you would typ
 
 Many commands use the concept of a "tournament ID". This is the unique portion of the Challonge URL for a given tournament, and will always start with `mc_`. For example, the tournament at `https://challonge.com/mc_foo` is `mc_foo`. Emcee will tell you the ID of a newly created tournament in its response.
 
-Different commands have different permissions required. "TO" means the user must have the "MC-TO" role that Emcee creates when it first enters the server. "Organiser" means the user must be listed as an organiser for the specific tournament. "Global" means any user can use the command.
+Different commands require different levels of permission. "TO" means the user must have the "MC-TO" role that Emcee creates when it first enters the server. "Organiser" means the user must be listed as an organiser for the specific tournament. "Global" means any user can use the command.
 
 - [Commands for tournament organisers](https://github.com/AlphaKretin/deck-parse-bot/wiki/Commands-for-tournament-organisers)
 - [Usage for tournament participants](https://github.com/AlphaKretin/deck-parse-bot/wiki/Usage-for-tournament-participants)
