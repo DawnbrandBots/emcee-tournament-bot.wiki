@@ -1,3 +1,5 @@
+`|` are literal parameter separators.
+
 ## Create tournament
 Usage: `mc!create name|description`
 
@@ -81,7 +83,7 @@ Permissions: Organiser
 Provides a list of all confirmed participants in the given tournament.
 
 ## Show participant deck
-Usage: `mc!deck id|@user`
+Usage: `mc!deck id OR @user`
 
 Permissions: Organiser
 
