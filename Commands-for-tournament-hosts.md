@@ -5,7 +5,7 @@ Usage: `mc!create name|description`
 
 Permissions: Organiser
 
-This command creates a new tournament, with the specified name and description. The description is what will appear when the tournament is opened for registration, so it should be fairly detailed. The tournament will be hosted on Challonge, and Emcee will response with a link to the page.
+This command creates a new tournament, with the specified name and description. The description is what will appear when the tournament is opened for registration, so it should be fairly detailed. The tournament will be hosted on Challonge, and Emcee will respond with a link to the page.
 ## Update tournament information
 Usage: `mc!update id|name|description`
 
