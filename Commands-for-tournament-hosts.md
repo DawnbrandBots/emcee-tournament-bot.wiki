@@ -11,7 +11,7 @@ Usage: `mc!update id|name|description`
 
 Updates the name and description of the given tournament before it is opened for registration.
 ## Add announcement channel
-Usage: `mc!addchannel id|type|#channel
+Usage: `mc!addchannel id|type|#channel`
 
 Permissions: Host
 
@@ -87,7 +87,7 @@ Permissions: Host
 Provides a list of all confirmed participants in the given tournament.
 
 ## Show participant deck
-Usage: `mc!deck id OR @user`
+Usage: `mc!deck id|@user`
 
 Permissions: Host
 
