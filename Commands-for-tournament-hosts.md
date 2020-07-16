@@ -18,7 +18,7 @@ Permissions: Host
 Records a Discord channel for the given tournament where announcements will be sent. If `type` is "private", then it will be a private channel intended only for hosts, where the decklists of registered users are sent. If it is anything else or left off, it will be a public channel where sign-up and new round announcements are posted. #channel should be a mention of a valid Discord text channel if it is provided, however, it is optional and if no such mention is found Emcee will add the current channel the command was sent in.
 
 ## Remove announcement channel
-Usage: `mc!removechannel id|type|#channel
+Usage: `mc!removechannel id|type|#channel`
 
 Permissions: Host
 
@@ -59,7 +59,7 @@ Permissions: Host
 Cancels the given tournament. This removes the participant role in each server, changes the status of the tournament on Challonge to "finished", and posts an announcement that the tournament is over to all public announcement channels. To end the tournament naturally, instead use the "next round" command during the final round.
 
 ## Submit score
-Usage: `mc!score id|@winner|score`
+Usage: `mc!score id|score|@winner`
 
 Permissions: Host
 
