@@ -92,3 +92,10 @@ Usage: `mc!deck id|@user`
 Permissions: Host
 
 Reposts the deck profile for the given user in the given tournament. `@user` should be a valid Discord mention of a user playing in the tournament.
+
+## Drop participant
+Usage: `mc!drop id|@user`
+
+Permissions: Host
+
+Removes the mentioned user from participating in the given tournament. `@user` should be a valid Discord mention of a user playing in the tournament.
