@@ -99,3 +99,10 @@ Usage: `mc!drop id|@user`
 Permissions: Host
 
 Removes the mentioned user from participating in the given tournament. `@user` should be a valid Discord mention of a user playing in the tournament.
+
+## Synchronise tournament info
+Usage: `mc!sync id`
+
+Permissions: Host
+
+Synchronises tournament data by querying the Challonge API. Run this any time you make changes to a tournament on the Challonge website without going through Emcee.
