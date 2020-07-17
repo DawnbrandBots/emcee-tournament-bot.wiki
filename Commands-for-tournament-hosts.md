@@ -52,7 +52,7 @@ Permissions: Host
 Starts the given tournament once it is open for registration. This removes all pending participants, that have checked the "✅" but not submitted a valid deck, deletes the registration message from all public announcement channels, changes the status of the tournament on Challonge to "in progress", and posts the announcement for the first round to all public announcement channels. 
 
 ## Cancel tournament
-Usage: `mc!cancels id`
+Usage: `mc!cancel id`
 
 Permissions: Host
 
