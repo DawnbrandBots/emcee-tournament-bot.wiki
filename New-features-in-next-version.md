@@ -1,6 +1,6 @@
 - Users can drop themselves in the middle of a tournament using a command. Hosts can still also drop users using a command.
 - Users can report scores for a match by using a command. Both users need to submit matching scores for it to be counted. Hosts can also report scores using a command by specifying the winner. 
-- Emcee can export CSV spreadsheets featuring either a list of all players alongside the archetype of their deck (ideal for casting a match) or a list of all deck archetypes alongside a count of how many there are of that archetype (ideal for making a pie chart).
+- Emcee can export CSV spreadsheets featuring a list of all players alongside the archetype of their deck (ideal for casting a match), a list of all deck archetypes alongside a count of how many there are of that archetype (ideal for making a pie chart), or a list of all players alongside their decklist (ideal for seeing how many of a card is played).
 - Emcee outputs the Username#1234 with the decklist for easier searchability.
 - Downloading YDK files should now work properly, hopefully, or it did already, it's not super clear.
 - Emcee now has a new deck reading system that should have up-to-date lists and if necessary can be tweaked to allow a different set of allowed cards without needing a custom banlist that falls out of date.
